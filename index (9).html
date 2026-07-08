@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muskan Inamdar | Data Analytics Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Segoe UI,Arial,sans-serif;background:#0b1020;color:#eef2ff}
+nav{position:sticky;top:0;background:#0b1020dd;backdrop-filter:blur(8px);display:flex;justify-content:center;gap:24px;padding:16px;border-bottom:1px solid #233}
+nav a{color:#fff;text-decoration:none}
+section{max-width:1100px;margin:auto;padding:80px 24px}
+.hero{min-height:90vh;display:flex;align-items:center}
+.card{background:#131b33;border:1px solid #26304d;border-radius:16px;padding:24px;margin:16px 0;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+h1{font-size:56px}h2{margin-bottom:18px;color:#8ab4ff}p,li{line-height:1.7}
+.btn{display:inline-block;background:#4f8cff;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;margin:8px 8px 0 0}
+footer{text-align:center;padding:30px;color:#aaa}
+#top{position:fixed;right:20px;bottom:20px;padding:12px 15px;border:none;border-radius:50%;background:#4f8cff;color:#fff;display:none}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
+</nav>
+<section class="hero">
+<div>
+<h1>Muskan Inamdar</h1>
+<h3>Data Analytics Enthusiast</h3><br>
+<p>Detail-oriented and motivated individual with a strong foundation in Data Analysis, SQL, Excel, Power BI and Python. Passionate about transforming raw data into actionable insights for better decision-making.</p><br>
+<a class="btn" href="#projects">View Projects</a>
+<a class="btn" href="#">Download Resume</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="card">
+Focused on collecting, cleaning, analyzing and visualizing data. Experienced in dashboard development using Excel and Power BI with strong analytical, communication and problem-solving skills.
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card"><b>B.Sc. Computer Science</b><br>Sinhgad College of Science, Pune<br>Nov 2022 – Aug 2025<br>CGPA: 7.63/10</div>
+<div class="card"><b>Class XII</b><br>Yashwant Vidyalay Junior College of Science<br>Mar 2022 – 78.43%</div>
+<div class="card"><b>Class X</b><br>Yashwant Vidyalay Khadakwasla<br>May 2020 – 90.20%</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Paid Digital Marketing Analysis Dashboard (Excel)</h3><p>Built an interactive dashboard using Pivot Tables, Charts, Conditional Formatting and Excel formulas. Cleaned data, calculated lead conversions, revenue, ad spend and conversion rate to evaluate campaign performance.</p></div>
+<div class="card"><h3>Sales Performance Dashboard (Power BI)</h3><p>Created an interactive dashboard using Power Query and DAX. Visualized revenue, profit margin, regional performance, KPIs and trends through dynamic charts and slicers.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="grid">
+<div class="card"><b>Analytics</b><ul><li>Excel</li><li>SQL</li><li>Power BI</li><li>Python</li></ul></div>
+<div class="card"><b>Core Skills</b><ul><li>Business Understanding</li><li>Statistical Analysis</li><li>Problem Solving</li><li>Communication</li><li>Team Collaboration</li><li>Time Management</li></ul></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<div class="card"><ul><li>Gen AI in Data Analytics (2025)</li><li>SQL – Simplilearn SkillUp (2024)</li><li>C++ Certification (2022)</li></ul></div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: inamdar.muskan2004@gmail.com</p>
+<p>Phone: +91-8847766506</p>
+<p>Location: Pune, Maharashtra, India</p>
+</div>
+</section>
+<footer>© 2026 Muskan Inamdar • Portfolio</footer>
+<button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+const b=document.getElementById('top');
+onscroll=()=>b.style.display=scrollY>300?'block':'none';
+document.querySelectorAll('.card').forEach(c=>{c.onmouseenter=()=>c.style.boxShadow='0 10px 30px rgba(79,140,255,.3)';c.onmouseleave=()=>c.style.boxShadow='none';});
+</script>
+</body></html>
